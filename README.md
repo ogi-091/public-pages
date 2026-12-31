@@ -9,6 +9,7 @@
 | 四目並べ（Connect Four） | [プライバシーポリシー](https://ogi-091.github.io/public-pages/connect-four/privacy-policy/) | [編集対象](site/connect-four/privacy-policy/index.html) |
 | ご当地ラーメン帳 | [プライバシーポリシー](https://ogi-091.github.io/public-pages/gotouchi-ramen/privacy-policy/) | [編集対象](site/gotouchi-ramen/privacy-policy/index.html) |
 | ぬりたび | [プライバシーポリシー](https://ogi-091.github.io/public-pages/nuritabi/privacy-policy/) | [編集対象](site/nuritabi/privacy-policy/index.html) |
+| 何あげたっけ？ | [プライバシーポリシー](https://ogi-091.github.io/public-pages/naniageta/privacy-policy/) | [編集対象](site/naniageta/privacy-policy/index.html) |
 | 複利計算 | [プライバシーポリシー](https://ogi-091.github.io/public-pages/fukuri-keisan/privacy-policy/) | [編集対象](site/fukuri-keisan/privacy-policy/index.html) |
 | Gobblet Goblins | [プライバシーポリシー](https://ogi-091.github.io/public-pages/gobblet-goblins/privacy-policy/) | [編集対象](site/gobblet-goblins/privacy-policy/index.html) |
 | はさみ将棋（Hasami Shogi） | [プライバシーポリシー](https://ogi-091.github.io/public-pages/hasami-shogi/privacy-policy/) | [編集対象](site/hasami-shogi/privacy-policy/index.html) |
