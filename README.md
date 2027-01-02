@@ -13,6 +13,7 @@
 | 複利計算 | [プライバシーポリシー](https://ogi-091.github.io/public-pages/fukuri-keisan/privacy-policy/) | [編集対象](site/fukuri-keisan/privacy-policy/index.html) |
 | Gobblet Goblins | [プライバシーポリシー](https://ogi-091.github.io/public-pages/gobblet-goblins/privacy-policy/) | [編集対象](site/gobblet-goblins/privacy-policy/index.html) |
 | はさみ将棋（Hasami Shogi） | [プライバシーポリシー](https://ogi-091.github.io/public-pages/hasami-shogi/privacy-policy/) | [編集対象](site/hasami-shogi/privacy-policy/index.html) |
+| 軍儀 | [プライバシーポリシー](https://ogi-091.github.io/public-pages/gungi/privacy-policy/) | [編集対象](site/gungi/privacy-policy/index.html) |
 | Tank（kisaragi） | [プライバシーポリシー](https://ogi-091.github.io/public-pages/kisaragi/privacy-policy/) | [編集対象](site/kisaragi/privacy-policy/index.html) |
 | aso-reports（運営者の個人用ツール） | [プライバシーポリシー](https://ogi-091.github.io/public-pages/aso-reports/privacy-policy/) | [編集対象](site/aso-reports/privacy-policy/index.html) |
 
